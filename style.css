@@ -1,0 +1,37 @@
+* {
+    user-select: none;
+-webkit-tap-highlight-color: transparent;
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+body {
+    background: url(images/bg-intro-mobile.png);
+background-color: hsl(0, 100%, 74%);
+font-family: Poppins;
+text-align: center;
+color: white;
+}
+#text-container {
+    margin-bottom: 30px;
+    padding: 20px;
+    margin-top: 30px;
+    h3 {
+        margin-bottom: 20px;
+        font-size: 23px;
+    }
+    h5 {
+        font-weight: 400;
+        font-size: 16px;
+    }
+}
+#color-container {
+    background-color: hsl(248, 32%, 49%);
+    padding: 30px;
+    width: 350px;
+    margin: 0 auto;
+    border-radius: 8px;
+    h3 em {
+        font-weight: 300;
+    }
+}
